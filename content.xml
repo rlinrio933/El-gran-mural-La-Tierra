@@ -1,0 +1,1173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260417150822T8OCKB</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604171508227X0PIS</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>EL GRAN MURAL</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Roberto Carlos Liñán del Río</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>El gran mural: Planeta Tierra</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776431280977</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mo2xbgue-h2c87yzkk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PLANETA TIERRA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PLANETA TIERRA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PLANETA TIERRA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PLANETA TIERRA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo2xbgue-h2c87yzkk</odePageId>
+      <odeBlockId>block-1776178179028-8li9lrpck</odeBlockId>
+      <blockName>Planeta Tierra</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo2xbgue-h2c87yzkk</odePageId>
+          <odeBlockId>block-1776178179028-8li9lrpck</odeBlockId>
+          <odeIdeviceId>idevice-1776178179026-fex1pmjl9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 465px;"><img src="{{context_path}}/content/resources/images.jpg" width="465" height="425" alt="" />
+<figcaption class="figcaption"><a href="https://www.shutterstock.com/es/" class="author" target="_blank" rel="noopener">Shutterstock</a>. <span class="title"><em>Planeta Tierra</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776178179026-fex1pmjl9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 465px;\"><img src=\"{{context_path}}/content/resources/images.jpg\" width=\"465\" height=\"425\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.shutterstock.com/es/\" class=\"author\" target=\"_blank\" rel=\"noopener\">Shutterstock</a>. <span class=\"title\"><em>Planeta Tierra</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo2xbguj-wjpu15ngq</odePageId>
+  <odeParentPageId>page-mo2xbgue-h2c87yzkk</odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo2xbguj-wjpu15ngq</odePageId>
+      <odeBlockId>block-1776151907329-316r4nyvi</odeBlockId>
+      <blockName>Presentación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo2xbguj-wjpu15ngq</odePageId>
+          <odeBlockId>block-1776151907329-316r4nyvi</odeBlockId>
+          <odeIdeviceId>idevice-1776151907326-ol1mx0zlg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¡¡Hola alumnos/as!!</strong></p>
+<p>En este nuevo proyecto, y coincidiendo con las actividades de visita a Emasa, Punto limpio de Málaga y Recisur, vamos hacer un viaje por nuestro planeta: La Tierra.</p>
+<p>¿Estáis preparados para emprender el viaje? ¿Habéis preparado la maleta? ¿Dispuesto a llenar un baúl de conocimientos, curiosidades e inquietudes?</p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776151907326-ol1mx0zlg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¡¡Hola alumnos/as!!</strong></p>\n<p>En este nuevo proyecto, y coincidiendo con las actividades de visita a Emasa, Punto limpio de Málaga y Recisur, vamos hacer un viaje por nuestro planeta: La Tierra.</p>\n<p>¿Estáis preparados para emprender el viaje? ¿Habéis preparado la maleta? ¿Dispuesto a llenar un baúl de conocimientos, curiosidades e inquietudes?</p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo2xbguj-wjpu15ngq</odePageId>
+      <odeBlockId>block-1776177274388-1zue6g5fi</odeBlockId>
+      <blockName>¿Preparados para la aventura?</blockName>
+      <iconName>video</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo2xbguj-wjpu15ngq</odePageId>
+          <odeBlockId>block-1776177274388-1zue6g5fi</odeBlockId>
+          <odeIdeviceId>idevice-1776177274386-x9n7xlr2q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p></p>
+<figure class="exe-figure exe-media position-center license-CC0" style="width: 560px;" id="fig_qgayefwe9"><iframe width="560" height="314" src="https://www.youtube.com/embed/LQxvaY5kSZg" allowfullscreen="allowfullscreen" data-mce-fragment="1"></iframe>
+<figcaption class="figcaption"><a href="https://www.youtube.com/@123aprendem%C3%A1s" target="_blank" class="author" rel="noopener">canal123 aprende más</a>. <span class="title"><em>La Tierra y sus características para niños</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="license nofollow noopener" target="_blank" title="Creative Commons (CC0)">CC0</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776177274386-x9n7xlr2q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p></p>\n<figure class=\"exe-figure exe-media position-center license-CC0\" style=\"width: 560px;\" id=\"fig_qgayefwe9\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/LQxvaY5kSZg\" allowfullscreen=\"allowfullscreen\" data-mce-fragment=\"1\"></iframe>\n<figcaption class=\"figcaption\"><a href=\"https://www.youtube.com/@123aprendem%C3%A1s\" target=\"_blank\" class=\"author\" rel=\"noopener\">canal123 aprende más</a>. <span class=\"title\"><em>La Tierra y sus características para niños</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" rel=\"license nofollow noopener\" target=\"_blank\" title=\"Creative Commons (CC0)\">CC0</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo2xbgul-b5xbh8y8u</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Organigrama del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Organigrama del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Organigrama del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo2xbgul-b5xbh8y8u</odePageId>
+      <odeBlockId>block-1776237269578-5zafdkkd3</odeBlockId>
+      <blockName>Descripción</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo2xbgul-b5xbh8y8u</odePageId>
+          <odeBlockId>block-1776237269578-5zafdkkd3</odeBlockId>
+          <odeIdeviceId>idevice-1776237269576-hmhmdl6iz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación vemos un cuadro sobre la descripción del proyecto. </p>
+<p><a href="https://drive.google.com/file/d/1vHH8PppbYtK_si5lMxHT1A57UtV-Kfg6/view?usp=sharing" title="Descripción">Cuadro descripción</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776237269576-hmhmdl6iz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación vemos un cuadro sobre la descripción del proyecto. </p>\n<p><a href=\"https://drive.google.com/file/d/1vHH8PppbYtK_si5lMxHT1A57UtV-Kfg6/view?usp=sharing\" title=\"Descripción\">Cuadro descripción</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo2xbgum-v19yu7ihu</odePageId>
+  <odeParentPageId>page-mo2xbgul-b5xbh8y8u</odeParentPageId>
+  <pageName>Protección de datos personales y Licencias</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y Licencias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Protección de datos personales y Licencias</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo2xbgum-v19yu7ihu</odePageId>
+      <odeBlockId>block-1776237914449-nyjxrha55</odeBlockId>
+      <blockName>Protección datos y Licencias</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo2xbgum-v19yu7ihu</odePageId>
+          <odeBlockId>block-1776237914449-nyjxrha55</odeBlockId>
+          <odeIdeviceId>idevice-1776237914447-qpzhyokxs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Por ser menores de edad, hay que tener en cuenta la protección de datos.</p>
+<p>A continuación vamos a ver una información básica, sencilla y muy clara a a hora de trabajar con las tecnologías. </p>
+<p><a href="https://drive.google.com/file/d/13pFU6AAlCJYdbffcjdHZ1OVaQx2B0jSO/view?usp=sharing" title="Infografía">¿ La vemos todos juntos?</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776237914447-qpzhyokxs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Por ser menores de edad, hay que tener en cuenta la protección de datos.</p>\n<p>A continuación vamos a ver una información básica, sencilla y muy clara a a hora de trabajar con las tecnologías. </p>\n<p><a href=\"https://drive.google.com/file/d/13pFU6AAlCJYdbffcjdHZ1OVaQx2B0jSO/view?usp=sharing\" title=\"Infografía\">¿ La vemos todos juntos?</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo2xbgun-wdakfaip6</odePageId>
+  <odeParentPageId>page-mo2xbgul-b5xbh8y8u</odeParentPageId>
+  <pageName>Organización del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Organización del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Organización del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo2xbgun-wdakfaip6</odePageId>
+      <odeBlockId>block-1776238464870-5akamuu5z</odeBlockId>
+      <blockName>¿Cómo vamos a organizarnos?</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo2xbgun-wdakfaip6</odePageId>
+          <odeBlockId>block-1776238464870-5akamuu5z</odeBlockId>
+          <odeIdeviceId>idevice-1776238464867-jydqoxjpu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Seguro que estáis deseando de empezar la aventura y empezar a llenar vuestro baúl. Veamos un esquema (mapa conceptual) de cuál será la organización global. </p>
+<figure class="exe-figure position-center" style="width: 576px;"><img src="{{context_path}}/content/resources/mapa-mental-768x768.png" width="576" height="576" alt="" />
+<figcaption class="figcaption"><a href="https://blog.bosquedefantasias.com/noticias/diferencias-mapa-mental-esquema-mapa-conceptual" class="author" target="_blank" rel="noopener">Bosquedelasfantasias</a>. <a href="https://blog.bosquedefantasias.com/noticias/diferencias-mapa-mental-esquema-mapa-conceptual" class="title" target="_blank" rel="noopener"><em>Mapa mental </em></a> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p></p>
+<p><br /></p>
+<p><em><strong>¿Cuá será el resultado final de nuestro proyecto? </strong></em></p>
+<p>Para la realización del mural se emplearán varias herramientas digitales, el esquema central del mural se realiza con Padlet, se realizará un mapa conceptual dónde figuren los apartados del mural. Se elige dicha herramienta por su fácil utilización y manejo para el alumnado de estas edades, siendo una herramienta digital y muy compleja, ya  que permite introducir textos, imágenes... La herramienta Canva es posible también manejarla pero pienso que para este alumnado les resulta más complicado, por lo que la utilizaría para edades más adultas.   Es como un corcho virtual dónde el alumnado puede pegar dibujos, textos o imágenes sobre cada apartado. Una vez visitado todo el mural, y al final de todo, la idea es crear un código QR con la herramienta generador de códigos QR o QRCode Monkey dónde nos lleve a un enlace de Kahoot!, y a jugar!!!!</p>
+<p><a href="https://drive.google.com/file/d/1T58rEBkFfrnRabPnZpq5e8Cc76G5IrhA/view?usp=sharing" title="mapa conceptual" style="color: #0a58ca; --bs-link-color-rgb: 10,88,202;">Organización temporal</a></p>
+<p><a href="https://drive.google.com/file/d/1xPMQtpUV4LBjLgpS2jZ9pZ0t8d5mi1PM/view?usp=sharing" title="">Línea temporal </a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776238464867-jydqoxjpu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Seguro que estáis deseando de empezar la aventura y empezar a llenar vuestro baúl. Veamos un esquema (mapa conceptual) de cuál será la organización global. </p>\n<figure class=\"exe-figure position-center\" style=\"width: 576px;\"><img src=\"{{context_path}}/content/resources/mapa-mental-768x768.png\" width=\"576\" height=\"576\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://blog.bosquedefantasias.com/noticias/diferencias-mapa-mental-esquema-mapa-conceptual\" class=\"author\" target=\"_blank\" rel=\"noopener\">Bosquedelasfantasias</a>. <a href=\"https://blog.bosquedefantasias.com/noticias/diferencias-mapa-mental-esquema-mapa-conceptual\" class=\"title\" target=\"_blank\" rel=\"noopener\"><em>Mapa mental </em></a> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p></p>\n<p><br /></p>\n<p><em><strong>¿Cuá será el resultado final de nuestro proyecto? </strong></em></p>\n<p>Para la realización del mural se emplearán varias herramientas digitales, el esquema central del mural se realiza con Padlet, se realizará un mapa conceptual dónde figuren los apartados del mural. Se elige dicha herramienta por su fácil utilización y manejo para el alumnado de estas edades, siendo una herramienta digital y muy compleja, ya  que permite introducir textos, imágenes... La herramienta Canva es posible también manejarla pero pienso que para este alumnado les resulta más complicado, por lo que la utilizaría para edades más adultas.   Es como un corcho virtual dónde el alumnado puede pegar dibujos, textos o imágenes sobre cada apartado. Una vez visitado todo el mural, y al final de todo, la idea es crear un código QR con la herramienta generador de códigos QR o QRCode Monkey dónde nos lleve a un enlace de Kahoot!, y a jugar!!!!</p>\n<p><a href=\"https://drive.google.com/file/d/1T58rEBkFfrnRabPnZpq5e8Cc76G5IrhA/view?usp=sharing\" title=\"mapa conceptual\" style=\"color: #0a58ca; --bs-link-color-rgb: 10,88,202;\">Organización temporal</a></p>\n<p><a href=\"https://drive.google.com/file/d/1xPMQtpUV4LBjLgpS2jZ9pZ0t8d5mi1PM/view?usp=sharing\" title=\"\">Línea temporal </a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo2xbgun-09o8q9a8b</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica ¿Qué vamos a trabajar?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica ¿Qué vamos a trabajar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica ¿Qué vamos a trabjar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía didáctica ¿Qué vamos a trabajar?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo2xbgun-09o8q9a8b</odePageId>
+      <odeBlockId>block-1776242247316-f8mrh2hm0</odeBlockId>
+      <blockName>¿Qué vamos a trabajar?</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo2xbgun-09o8q9a8b</odePageId>
+          <odeBlockId>block-1776242247316-f8mrh2hm0</odeBlockId>
+          <odeIdeviceId>idevice-1776242247313-h59z7vwq3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Es hora de ponerse manos a la obra, de coger nuestras maletas y de forma organizada, en silencio y desde nuestros asientos, nos vamos a enfrentar a un mundo desconocido. </p>
+<p>Para empezar esta aventura y convertirnos en personas más responsables con nuestro entorno, vamos a ver diferentes actividades, tareas, juegos y retos que tendremos que ir superando. </p>
+<p>A largo de las diferentes sesiones trabajaremos la temática del planeta Tierra, os dejo el siguiente enlace dónde encontraréis información más detallada: <a href="https://padlet.com/rlinrio933/la-tierra-hany9qplcuk5s8pw" title="padlet">sesiones</a></p>
+<p> </p>
+<figure class="exe-figure position-center" style="width: 736px;"><img src="{{context_path}}/content/resources/docente enseñando.jpg" width="736" height="635" alt="" />
+<figcaption class="figcaption"><a href="https://es.pinterest.com/vecteezy/" class="author" target="_blank" rel="noopener">vecteezy</a>. <a href="https://es.pinterest.com/pin/103019910220386745/" class="title" target="_blank" rel="noopener"><em>Maestro enseñando a sus alumnos</em></a> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p><br /><br /> </p>
+<p><br /></p>
+<p>Además, podéis conocer qué criterios de evaluación se va asociar a cada tarea, así como el tipo de agrupamientos, duración de las actividades, recursos y herramientas... ¡Ojo! Pinchad en el siguiente enlace, que es una información muy importante a tener en cuenta: <a href="https://drive.google.com/file/d/1ae2nuwOyz6v0twHJ9gCnQw4qQfvIL5Lw/view?usp=sharing" title="">tareas y criterios</a></p>
+<p>¡¡¡¡¡Mucho ánimo, seguro que lo hacéis genial!!!!!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776242247313-h59z7vwq3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Es hora de ponerse manos a la obra, de coger nuestras maletas y de forma organizada, en silencio y desde nuestros asientos, nos vamos a enfrentar a un mundo desconocido. </p>\n<p>Para empezar esta aventura y convertirnos en personas más responsables con nuestro entorno, vamos a ver diferentes actividades, tareas, juegos y retos que tendremos que ir superando. </p>\n<p>A largo de las diferentes sesiones trabajaremos la temática del planeta Tierra, os dejo el siguiente enlace dónde encontraréis información más detallada: <a href=\"https://padlet.com/rlinrio933/la-tierra-hany9qplcuk5s8pw\" title=\"padlet\">sesiones</a></p>\n<p> </p>\n<figure class=\"exe-figure position-center\" style=\"width: 736px;\"><img src=\"{{context_path}}/content/resources/docente enseñando.jpg\" width=\"736\" height=\"635\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://es.pinterest.com/vecteezy/\" class=\"author\" target=\"_blank\" rel=\"noopener\">vecteezy</a>. <a href=\"https://es.pinterest.com/pin/103019910220386745/\" class=\"title\" target=\"_blank\" rel=\"noopener\"><em>Maestro enseñando a sus alumnos</em></a> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p><br /><br /> </p>\n<p><br /></p>\n<p>Además, podéis conocer qué criterios de evaluación se va asociar a cada tarea, así como el tipo de agrupamientos, duración de las actividades, recursos y herramientas... ¡Ojo! Pinchad en el siguiente enlace, que es una información muy importante a tener en cuenta: <a href=\"https://drive.google.com/file/d/1ae2nuwOyz6v0twHJ9gCnQw4qQfvIL5Lw/view?usp=sharing\" title=\"\">tareas y criterios</a></p>\n<p>¡¡¡¡¡Mucho ánimo, seguro que lo hacéis genial!!!!!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo2xbguo-s6so7vk62</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas tecnológicas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas tecnológicas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas tecnológicas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo2xbguo-s6so7vk62</odePageId>
+      <odeBlockId>block-1776249509456-lbozb3c0t</odeBlockId>
+      <blockName>Herramientas tecnológicas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo2xbguo-s6so7vk62</odePageId>
+          <odeBlockId>block-1776249509456-lbozb3c0t</odeBlockId>
+          <odeIdeviceId>idevice-1776249509454-bctz0h9hp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Cómo ya sabéis, hay muchas plataformas y herramientas digitales que se pueden utilizar en el ámbito educativo para el aprendizaje. Algunas de ellas utilizamos en las clases casi diariamente, os encantan y no solo nos divertimos, sino que aprendemos mucho. </p>
+<p>Os dejo un resumen de las que vamos a emplear en este proyecto, si queréis descubrirlas pinchad en el siguiente <a href="https://view.genially.com/69c593a0f817d23cf236a653" title="">enlace</a> .</p>
+<figure class="exe-figure position-center" style="width: 487px;"><img src="{{context_path}}/content/resources/Herramientas.jpg" width="487" height="444" alt="" />
+<figcaption class="figcaption"><span class="author">Gobierno de Canarias</span>. <a href="https://www3.gobiernodecanarias.org/medusa/ecoblog/gcrulem/tic/" class="title" target="_blank" rel="noopener"><em>Herramientas Tecnológicas</em></a> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" class="license" target="_blank" rel="noopener">CC0</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776249509454-bctz0h9hp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Cómo ya sabéis, hay muchas plataformas y herramientas digitales que se pueden utilizar en el ámbito educativo para el aprendizaje. Algunas de ellas utilizamos en las clases casi diariamente, os encantan y no solo nos divertimos, sino que aprendemos mucho. </p>\n<p>Os dejo un resumen de las que vamos a emplear en este proyecto, si queréis descubrirlas pinchad en el siguiente <a href=\"https://view.genially.com/69c593a0f817d23cf236a653\" title=\"\">enlace</a> .</p>\n<figure class=\"exe-figure position-center\" style=\"width: 487px;\"><img src=\"{{context_path}}/content/resources/Herramientas.jpg\" width=\"487\" height=\"444\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Gobierno de Canarias</span>. <a href=\"https://www3.gobiernodecanarias.org/medusa/ecoblog/gcrulem/tic/\" class=\"title\" target=\"_blank\" rel=\"noopener\"><em>Herramientas Tecnológicas</em></a> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC0</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo2xbgup-0ihp2sb10</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de Evaluación</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo2xbgup-0ihp2sb10</odePageId>
+      <odeBlockId>block-1776250306931-k7wisowl1</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo2xbgup-0ihp2sb10</odePageId>
+          <odeBlockId>block-1776250306931-k7wisowl1</odeBlockId>
+          <odeIdeviceId>idevice-1776250306927-5zkqcfyvc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para la evaluación de este proyecto, se han seleccionado dos instrumentos de evaluación que se pueden observar en el siguiente enlace.</p>
+<p><a href="https://drive.google.com/file/d/1si-Ipdl8pIJnIQxnSPblT9p-9BfNjY5E/view?usp=sharing" title="Instrumentos">https://drive.google.com/file/d/1si-Ipdl8pIJnIQxnSPblT9p-9BfNjY5E/view?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776250306927-5zkqcfyvc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para la evaluación de este proyecto, se han seleccionado dos instrumentos de evaluación que se pueden observar en el siguiente enlace.</p>\n<p><a href=\"https://drive.google.com/file/d/1si-Ipdl8pIJnIQxnSPblT9p-9BfNjY5E/view?usp=sharing\" title=\"Instrumentos\">https://drive.google.com/file/d/1si-Ipdl8pIJnIQxnSPblT9p-9BfNjY5E/view?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo2xbguq-e7l6djuhs</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Final de nuestra aventura</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Final de nuestra aventura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Final de nuestra aventura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo2xbguq-e7l6djuhs</odePageId>
+      <odeBlockId>block-1776250886900-ztjum8ryi</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo2xbguq-e7l6djuhs</odePageId>
+          <odeBlockId>block-1776250886900-ztjum8ryi</odeBlockId>
+          <odeIdeviceId>idevice-1776250886896-etuz5xc1i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Nos despedimos!</p>
+<p>Espero que hayáis aprendido mucho a lo largo de este maravilloso proyecto y hayáis disfrutado con todas las actividades. Seguro que os habéis convertidos en auténticos protagonistas y habéis disfrutado en este viaje a un mundo desconocido. Seguro que habéis llenado vuestros baúles de grandes momentos, ideas, conocimiento sobre el planeta azul, nuestro planeta. </p>
+<p>¡Os espero en el siguiente proyecto!</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776250886896-etuz5xc1i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Nos despedimos!</p>\n<p>Espero que hayáis aprendido mucho a lo largo de este maravilloso proyecto y hayáis disfrutado con todas las actividades. Seguro que os habéis convertidos en auténticos protagonistas y habéis disfrutado en este viaje a un mundo desconocido. Seguro que habéis llenado vuestros baúles de grandes momentos, ideas, conocimiento sobre el planeta azul, nuestro planeta. </p>\n<p>¡Os espero en el siguiente proyecto!</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo2xbgur-gno8e2xm8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo2xbgur-gno8e2xm8</odePageId>
+      <odeBlockId>block-1776251554322-c9urjglqv</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo2xbgur-gno8e2xm8</odePageId>
+          <odeBlockId>block-1776251554322-c9urjglqv</odeBlockId>
+          <odeIdeviceId>idevice-1776251554319-y697xmnks</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Información general sobre este recurso educativo. </p>
+<p></p>
+<table border="1" class="exe-table" style="width: 100%; height: 221.469px; border-style: solid;">
+<tbody>
+<tr style="height: 52.1562px;">
+<td style="width: 21.6981%; height: 52.1562px;">
+<h4>Título</h4>
+</td>
+<td style="width: 78.3019%; height: 52.1562px;">Planeta Tierra: gran mural </td>
+</tr>
+<tr style="height: 65px;">
+<td style="width: 21.6981%; height: 65px;">
+<h4>Descripción</h4>
+</td>
+<td style="width: 78.3019%; height: 65px;">Viaje por nuestro planeta dónde culminará nuestro conocimiento con un gran mural organizado por diferentes aspectos. </td>
+</tr>
+<tr style="height: 52.1562px;">
+<td style="width: 21.6981%; height: 52.1562px;">
+<h4>Autoría</h4>
+</td>
+<td style="width: 78.3019%; height: 52.1562px;">Roberto Carlos Liñán del Río</td>
+</tr>
+<tr style="height: 52.1562px;">
+<td style="width: 21.6981%; height: 52.1562px;">
+<h4>Licencia</h4>
+</td>
+<td style="width: 78.3019%; height: 52.1562px;" title=""><a href="https://creativecommons.org/licences/by-sa/4.0/.">https://creativecommons.org/licences/by-sa/4.0/.</a></td>
+</tr>
+<tr>
+<td style="width: 21.6981%;">
+<h4>Archivo  editable</h4>
+</td>
+<td style="width: 78.3019%;"> <a href="https://drive.google.com/file/d/13xlUWRwZQUuJhxFQS5FAgmTj6DjrBscT/view?usp=sharing" title=""><img src="{{context_path}}/content/resources/download.png" width="44" height="44" alt="" /></a>  </td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776251554319-y697xmnks","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Información general sobre este recurso educativo. </p>\n<p></p>\n<table border=\"1\" class=\"exe-table\" style=\"width: 100%; height: 221.469px; border-style: solid;\">\n<tbody>\n<tr style=\"height: 52.1562px;\">\n<td style=\"width: 21.6981%; height: 52.1562px;\">\n<h4>Título</h4>\n</td>\n<td style=\"width: 78.3019%; height: 52.1562px;\">Planeta Tierra: gran mural </td>\n</tr>\n<tr style=\"height: 65px;\">\n<td style=\"width: 21.6981%; height: 65px;\">\n<h4>Descripción</h4>\n</td>\n<td style=\"width: 78.3019%; height: 65px;\">Viaje por nuestro planeta dónde culminará nuestro conocimiento con un gran mural organizado por diferentes aspectos. </td>\n</tr>\n<tr style=\"height: 52.1562px;\">\n<td style=\"width: 21.6981%; height: 52.1562px;\">\n<h4>Autoría</h4>\n</td>\n<td style=\"width: 78.3019%; height: 52.1562px;\">Roberto Carlos Liñán del Río</td>\n</tr>\n<tr style=\"height: 52.1562px;\">\n<td style=\"width: 21.6981%; height: 52.1562px;\">\n<h4>Licencia</h4>\n</td>\n<td style=\"width: 78.3019%; height: 52.1562px;\" title=\"\"><a href=\"https://creativecommons.org/licences/by-sa/4.0/.\">https://creativecommons.org/licences/by-sa/4.0/.</a></td>\n</tr>\n<tr>\n<td style=\"width: 21.6981%;\">\n<h4>Archivo  editable</h4>\n</td>\n<td style=\"width: 78.3019%;\"> <a href=\"https://drive.google.com/file/d/13xlUWRwZQUuJhxFQS5FAgmTj6DjrBscT/view?usp=sharing\" title=\"\"><img src=\"{{context_path}}/content/resources/download.png\" width=\"44\" height=\"44\" alt=\"\" /></a>  </td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
